@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/hepatitis"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This dataset contains occurrences of hepatitis in people. 
+About one in five of the 155 hepatitis patients died, and a low level of albumin, a protein made by the liver, marked who was most at risk: 11 of the 18 with the lowest levels died, against 3 of the 75 with the highest. Each row is one patient, with age, symptoms, blood test results and whether they lived or died. It is a classic small dataset for teaching survival prediction.
 
 ## Data
 

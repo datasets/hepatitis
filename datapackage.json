@@ -123,12 +123,103 @@
     }
   ],
   "name": "hepatitis",
-  "title": "Hepatitis",
+  "title": "Hepatitis patient survival",
+  "description": "About one in five of the 155 hepatitis patients died, and a low level of albumin, a protein made by the liver, marked who was most at risk: 11 of the 18 with the lowest levels died, against 3 of the 75 with the highest. Each row is one patient, with age, symptoms, blood test results and whether they lived or died. It is a classic small dataset for teaching survival prediction.",
   "licenses": [
     {
       "name": "odc-pddl",
       "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
       "path": "http://opendatacommons.org/licenses/pddl/"
+    }
+  ],
+  "views": [
+    {
+      "name": "deaths-by-albumin",
+      "title": "The lower their albumin, the more hepatitis patients died",
+      "description": "Share of patients who died, by the level of albumin in their blood. Sixteen patients with no albumin result are left out.",
+      "resourceName": "hepatitis",
+      "specType": "plot",
+      "spec": {
+        "height": 240,
+        "marginLeft": 130,
+        "x": {
+          "domain": [
+            0,
+            100
+          ],
+          "label": "Patients who died (%)",
+          "grid": true
+        },
+        "y": {
+          "label": "Albumin (g/dL)",
+          "domain": [
+            "Below 3",
+            "3 to 3.5",
+            "3.5 to 4",
+            "4 or more"
+          ]
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "staticData": [
+              {
+                "band": "Below 3",
+                "pct": 61.1,
+                "label": "61% (11 of 18)"
+              },
+              {
+                "band": "3 to 3.5",
+                "pct": 38.9,
+                "label": "39% (7 of 18)"
+              },
+              {
+                "band": "3.5 to 4",
+                "pct": 21.4,
+                "label": "21% (6 of 28)"
+              },
+              {
+                "band": "4 or more",
+                "pct": 4.0,
+                "label": "4% (3 of 75)"
+              }
+            ],
+            "x": "pct",
+            "y": "band",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "band": "Below 3",
+                "pct": 61.1,
+                "label": "61% (11 of 18)"
+              },
+              {
+                "band": "3 to 3.5",
+                "pct": 38.9,
+                "label": "39% (7 of 18)"
+              },
+              {
+                "band": "3.5 to 4",
+                "pct": 21.4,
+                "label": "21% (6 of 28)"
+              },
+              {
+                "band": "4 or more",
+                "pct": 4.0,
+                "label": "4% (3 of 75)"
+              }
+            ],
+            "x": "pct",
+            "y": "band",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 4
+          }
+        ]
+      }
     }
   ]
 }
