@@ -100,6 +100,7 @@
           {
             "name": "protime",
             "type": "integer",
+            "description": "Prothrombin time. Empty for the 67 patients where the source marks it as missing. One patient has 0 in the source file, which may mean no figure; it is kept as the source gives it.",
             "format": "default"
           },
           {

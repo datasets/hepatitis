@@ -14,7 +14,7 @@ Donor: G.Gong (Carnegie-Mellon University) via Bojan Cestnik Jozef Stefan Instit
 * alk_phosphate: 33 - 250
 * sgot: 13 - 500
 * albumin: 2.1 - 6.0
-* protime: 10 - 100
+* protime: 10 - 100. Empty for the 67 patients where the source marks it as missing (`?`). One patient has 0 in the source file, outside the stated range, which may mean no figure; it is kept as the source gives it.
 * others: true - false
 
 Data is located in directory `data`
